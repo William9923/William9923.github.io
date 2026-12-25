@@ -1,6 +1,6 @@
 baseURL = 'https://williamong.vercel.app/'
 locale = 'en-US'
-title = 'William Ong'
+title = '(っʕ•ᴥ•ʔ)っ William Ong'
 theme = 'hugo-bearblog'
 author = 'William Ong'
 copyright = 'Copyright © 2026, William Ong.'
@@ -11,7 +11,7 @@ enableRobotsTXT = true
     style = 'monokai'
     lineNos = false
     codeFences = true
-    noClasses = true
+    noClasses = false
 
 [permalinks]
   blog = '/:slug/'

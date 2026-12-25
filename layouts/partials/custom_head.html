@@ -5,21 +5,31 @@
   }
 
   @media (prefers-color-scheme: dark) {
-    :root {
-      --code-bg: #1a2632;
-      --code-color: #e0e0e0;
+    :root:not([data-theme="light"]) {
+      --background-color: #181616;
+      --heading-color: #c4b28a;
+      --text-color: #c5c9c5;
+      --link-color: #8ba4b0;
+      --visited-color: #a292a3;
+      --blockquote-color: #a6a69c;
+      --code-bg: #282727;
+      --code-color: #c5c9c5;
+      --border-color: #393836;
+      --link-hover-color: #87a987;
     }
   }
 
   html[data-theme="dark"] {
-    --background-color: #01242e;
-    --heading-color: #eee;
-    --text-color: #ddd;
-    --link-color: #8cc2dd;
-    --visited-color: #8b6fcb;
-    --blockquote-color: #ccc;
-    --code-bg: #1a2632;
-    --code-color: #e0e0e0;
+    --background-color: #181616;
+    --heading-color: #c4b28a;
+    --text-color: #c5c9c5;
+    --link-color: #8ba4b0;
+    --visited-color: #a292a3;
+    --blockquote-color: #a6a69c;
+    --code-bg: #282727;
+    --code-color: #c5c9c5;
+    --border-color: #393836;
+    --link-hover-color: #87a987;
   }
 
   html[data-theme="light"] {
@@ -51,6 +61,26 @@
 
   #theme-toggle:hover {
     opacity: 1;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) blockquote,
+    :root:not([data-theme="light"]) hr {
+      border-color: var(--border-color);
+    }
+
+    :root:not([data-theme="light"]) a:hover {
+      color: var(--link-hover-color);
+    }
+  }
+
+  html[data-theme="dark"] blockquote,
+  html[data-theme="dark"] hr {
+    border-color: var(--border-color);
+  }
+
+  html[data-theme="dark"] a:hover {
+    color: var(--link-hover-color);
   }
 
   img {
@@ -357,6 +387,159 @@
   html[data-theme="dark"] .chroma .gi { color:#a6e22e }
   html[data-theme="dark"] .chroma .gs { font-weight:bold }
   html[data-theme="dark"] .chroma .gu { color:#75715e }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .bg,
+    :root:not([data-theme="light"]) .chroma {
+      color: #c5c9c5;
+      background-color: #282727;
+    }
+
+    :root:not([data-theme="light"]) .chroma .k,
+    :root:not([data-theme="light"]) .chroma .kc,
+    :root:not([data-theme="light"]) .chroma .kd,
+    :root:not([data-theme="light"]) .chroma .kn,
+    :root:not([data-theme="light"]) .chroma .kp,
+    :root:not([data-theme="light"]) .chroma .kr,
+    :root:not([data-theme="light"]) .chroma .err,
+    :root:not([data-theme="light"]) .chroma .gd { color: #c4746e; }
+    :root:not([data-theme="light"]) .chroma .kt,
+    :root:not([data-theme="light"]) .chroma .nc,
+    :root:not([data-theme="light"]) .chroma .nn,
+    :root:not([data-theme="light"]) .chroma .no,
+    :root:not([data-theme="light"]) .chroma .ne,
+    :root:not([data-theme="light"]) .chroma .nb,
+    :root:not([data-theme="light"]) .chroma .bp { color: #8ea4a2; }
+    :root:not([data-theme="light"]) .chroma .ni { color: #a292a3; }
+    :root:not([data-theme="light"]) .chroma .na,
+    :root:not([data-theme="light"]) .chroma .nd,
+    :root:not([data-theme="light"]) .chroma .nf,
+    :root:not([data-theme="light"]) .chroma .fm,
+    :root:not([data-theme="light"]) .chroma .nx,
+    :root:not([data-theme="light"]) .chroma .nv,
+    :root:not([data-theme="light"]) .chroma .vc,
+    :root:not([data-theme="light"]) .chroma .vg,
+    :root:not([data-theme="light"]) .chroma .vi,
+    :root:not([data-theme="light"]) .chroma .vm,
+    :root:not([data-theme="light"]) .chroma .nl { color: #8ba4b0; }
+    :root:not([data-theme="light"]) .chroma .s,
+    :root:not([data-theme="light"]) .chroma .sa,
+    :root:not([data-theme="light"]) .chroma .sb,
+    :root:not([data-theme="light"]) .chroma .sc,
+    :root:not([data-theme="light"]) .chroma .dl,
+    :root:not([data-theme="light"]) .chroma .sd,
+    :root:not([data-theme="light"]) .chroma .s2,
+    :root:not([data-theme="light"]) .chroma .sh,
+    :root:not([data-theme="light"]) .chroma .sx,
+    :root:not([data-theme="light"]) .chroma .sr,
+    :root:not([data-theme="light"]) .chroma .s1,
+    :root:not([data-theme="light"]) .chroma .ss,
+    :root:not([data-theme="light"]) .chroma .gi { color: #87a987; }
+    :root:not([data-theme="light"]) .chroma .m,
+    :root:not([data-theme="light"]) .chroma .mb,
+    :root:not([data-theme="light"]) .chroma .mf,
+    :root:not([data-theme="light"]) .chroma .mh,
+    :root:not([data-theme="light"]) .chroma .mi,
+    :root:not([data-theme="light"]) .chroma .il,
+    :root:not([data-theme="light"]) .chroma .mo,
+    :root:not([data-theme="light"]) .chroma .l,
+    :root:not([data-theme="light"]) .chroma .ld { color: #c4b28a; }
+    :root:not([data-theme="light"]) .chroma .o,
+    :root:not([data-theme="light"]) .chroma .ow,
+    :root:not([data-theme="light"]) .chroma .or,
+    :root:not([data-theme="light"]) .chroma .se { color: #8992a7; }
+    :root:not([data-theme="light"]) .chroma .c,
+    :root:not([data-theme="light"]) .chroma .ch,
+    :root:not([data-theme="light"]) .chroma .cm,
+    :root:not([data-theme="light"]) .chroma .c1,
+    :root:not([data-theme="light"]) .chroma .cs,
+    :root:not([data-theme="light"]) .chroma .cp,
+    :root:not([data-theme="light"]) .chroma .cpf,
+    :root:not([data-theme="light"]) .chroma .gu { color: #a6a69c; }
+    :root:not([data-theme="light"]) .chroma .p,
+    :root:not([data-theme="light"]) .chroma .ge,
+    :root:not([data-theme="light"]) .chroma .go,
+    :root:not([data-theme="light"]) .chroma .w { color: #c5c9c5; }
+    :root:not([data-theme="light"]) .chroma .hl,
+    :root:not([data-theme="light"]) .chroma .err { background-color: #393836; }
+    :root:not([data-theme="light"]) .chroma .ln,
+    :root:not([data-theme="light"]) .chroma .lnt { color: #a6a69c; }
+  }
+
+  html[data-theme="dark"] .bg,
+  html[data-theme="dark"] .chroma {
+    color: #c5c9c5;
+    background-color: #282727;
+  }
+  html[data-theme="dark"] .chroma .k,
+  html[data-theme="dark"] .chroma .kc,
+  html[data-theme="dark"] .chroma .kd,
+  html[data-theme="dark"] .chroma .kn,
+  html[data-theme="dark"] .chroma .kp,
+  html[data-theme="dark"] .chroma .kr,
+  html[data-theme="dark"] .chroma .err,
+  html[data-theme="dark"] .chroma .gd { color: #c4746e; }
+  html[data-theme="dark"] .chroma .kt,
+  html[data-theme="dark"] .chroma .nc,
+  html[data-theme="dark"] .chroma .nn,
+  html[data-theme="dark"] .chroma .no,
+  html[data-theme="dark"] .chroma .ne,
+  html[data-theme="dark"] .chroma .nb,
+  html[data-theme="dark"] .chroma .bp { color: #8ea4a2; }
+  html[data-theme="dark"] .chroma .ni { color: #a292a3; }
+  html[data-theme="dark"] .chroma .na,
+  html[data-theme="dark"] .chroma .nd,
+  html[data-theme="dark"] .chroma .nf,
+  html[data-theme="dark"] .chroma .fm,
+  html[data-theme="dark"] .chroma .nx,
+  html[data-theme="dark"] .chroma .nv,
+  html[data-theme="dark"] .chroma .vc,
+  html[data-theme="dark"] .chroma .vg,
+  html[data-theme="dark"] .chroma .vi,
+  html[data-theme="dark"] .chroma .vm,
+  html[data-theme="dark"] .chroma .nl { color: #8ba4b0; }
+  html[data-theme="dark"] .chroma .s,
+  html[data-theme="dark"] .chroma .sa,
+  html[data-theme="dark"] .chroma .sb,
+  html[data-theme="dark"] .chroma .sc,
+  html[data-theme="dark"] .chroma .dl,
+  html[data-theme="dark"] .chroma .sd,
+  html[data-theme="dark"] .chroma .s2,
+  html[data-theme="dark"] .chroma .sh,
+  html[data-theme="dark"] .chroma .sx,
+  html[data-theme="dark"] .chroma .sr,
+  html[data-theme="dark"] .chroma .s1,
+  html[data-theme="dark"] .chroma .ss,
+  html[data-theme="dark"] .chroma .gi { color: #87a987; }
+  html[data-theme="dark"] .chroma .m,
+  html[data-theme="dark"] .chroma .mb,
+  html[data-theme="dark"] .chroma .mf,
+  html[data-theme="dark"] .chroma .mh,
+  html[data-theme="dark"] .chroma .mi,
+  html[data-theme="dark"] .chroma .il,
+  html[data-theme="dark"] .chroma .mo,
+  html[data-theme="dark"] .chroma .l,
+  html[data-theme="dark"] .chroma .ld { color: #c4b28a; }
+  html[data-theme="dark"] .chroma .o,
+  html[data-theme="dark"] .chroma .ow,
+  html[data-theme="dark"] .chroma .or,
+  html[data-theme="dark"] .chroma .se { color: #8992a7; }
+  html[data-theme="dark"] .chroma .c,
+  html[data-theme="dark"] .chroma .ch,
+  html[data-theme="dark"] .chroma .cm,
+  html[data-theme="dark"] .chroma .c1,
+  html[data-theme="dark"] .chroma .cs,
+  html[data-theme="dark"] .chroma .cp,
+  html[data-theme="dark"] .chroma .cpf,
+  html[data-theme="dark"] .chroma .gu { color: #a6a69c; }
+  html[data-theme="dark"] .chroma .p,
+  html[data-theme="dark"] .chroma .ge,
+  html[data-theme="dark"] .chroma .go,
+  html[data-theme="dark"] .chroma .w { color: #c5c9c5; }
+  html[data-theme="dark"] .chroma .hl,
+  html[data-theme="dark"] .chroma .err { background-color: #393836; }
+  html[data-theme="dark"] .chroma .ln,
+  html[data-theme="dark"] .chroma .lnt { color: #a6a69c; }
 </style>
 
 {{ if hugo.IsProduction }}

@@ -4,7 +4,7 @@ title = 'About'
 
 # William Ong
 
-Software Engineer at [Grab](https://www.grab.com/), working on [GrabInsure](https://www.grabinsure.sg/) backend systems in Go, Python, and Java.
+Hi folks, I’m a software engineer based in APAC and currently working on [Grab](https://www.grab.com/) at the [GrabInsure](https://www.grabinsure.sg/) team.
 
 I've been building software since 2020 and working professionally since 2022. Previously, I worked at [Gojek](https://www.gojek.io/) on the Fulfillment (Allocation) team and at [Shopee](https://shopee.co.id) on the Payment team.
 
