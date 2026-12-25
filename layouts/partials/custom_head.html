@@ -1,7 +1,15 @@
 <style>
   :root {
-    --code-bg: #272822;
-    --code-color: #f8f8f2;
+    --background-color: #f2ecbc;
+    --heading-color: #545464;
+    --text-color: #545464;
+    --link-color: #4d699b;
+    --visited-color: #624c83;
+    --blockquote-color: #716e61;
+    --code-bg: #d5cea3;
+    --code-color: #545464;
+    --border-color: #a09cac;
+    --link-hover-color: #6f894e;
   }
 
   @media (prefers-color-scheme: dark) {
@@ -33,14 +41,16 @@
   }
 
   html[data-theme="light"] {
-    --background-color: #fff;
-    --heading-color: #222;
-    --text-color: #444;
-    --link-color: #3273dc;
-    --visited-color: #8b6fcb;
-    --blockquote-color: #222;
-    --code-bg: #272822;
-    --code-color: #f8f8f2;
+    --background-color: #f2ecbc;
+    --heading-color: #545464;
+    --text-color: #545464;
+    --link-color: #4d699b;
+    --visited-color: #624c83;
+    --blockquote-color: #716e61;
+    --code-bg: #d5cea3;
+    --code-color: #545464;
+    --border-color: #a09cac;
+    --link-hover-color: #6f894e;
   }
 
   nav {
@@ -387,6 +397,32 @@
   html[data-theme="dark"] .chroma .gi { color:#a6e22e }
   html[data-theme="dark"] .chroma .gs { font-weight:bold }
   html[data-theme="dark"] .chroma .gu { color:#75715e }
+
+  :root:not([data-theme="dark"]) .bg,
+  :root:not([data-theme="dark"]) .chroma {
+    color: #545464;
+    background-color: #d5cea3;
+  }
+  :root:not([data-theme="dark"]) .chroma :is(.k, .kc, .kd, .kn, .kp, .kr, .nt) { color: #624c83; }
+  :root:not([data-theme="dark"]) .chroma :is(.kt, .nc, .nn, .no, .ne) { color: #597b75; }
+  :root:not([data-theme="dark"]) .chroma :is(.na, .nd, .nf, .fm, .nt) { color: #4d699b; }
+  :root:not([data-theme="dark"]) .chroma :is(.nx, .nv, .vc, .vg, .vi, .vm, .nl) { color: #77713f; }
+  :root:not([data-theme="dark"]) .chroma :is(.s, .sa, .sb, .sc, .dl, .sd, .s2, .sh, .sx, .sr, .s1, .ss, .gi) { color: #6f894e; }
+  :root:not([data-theme="dark"]) .chroma :is(.m, .mb, .mf, .mh, .mi, .il, .mo, .l, .ld) { color: #b35b79; }
+  :root:not([data-theme="dark"]) .chroma :is(.o, .ow, .or, .se) { color: #836f4a; }
+  :root:not([data-theme="dark"]) .chroma :is(.c, .ch, .cm, .c1, .cs, .cp, .cpf, .gu) { color: #716e61; }
+  :root:not([data-theme="dark"]) .chroma :is(.p, .ge, .go, .w) { color: #545464; }
+  :root:not([data-theme="dark"]) .chroma :is(.err, .gd) { color: #c84053; }
+  :root:not([data-theme="dark"]) .chroma :is(.hl, .err) { background-color: #c9cbd1; }
+  :root:not([data-theme="dark"]) .chroma :is(.ln, .lnt) { color: #a09cac; }
+
+  :root:not([data-theme="dark"]) blockquote,
+  :root:not([data-theme="dark"]) hr { border-color: var(--border-color); }
+  :root:not([data-theme="dark"]) a:hover { color: var(--link-hover-color); }
+
+  html[data-theme="light"] blockquote,
+  html[data-theme="light"] hr { border-color: var(--border-color); }
+  html[data-theme="light"] a:hover { color: var(--link-hover-color); }
 
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) .bg,
