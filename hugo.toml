@@ -1,6 +1,6 @@
 baseURL = 'https://williamong.vercel.app/'
 locale = 'en-US'
-title = '(っʕ•ᴥ•ʔ)っ William Ong'
+title = 'ฅ(=^.^=)ฅ William Ong'
 theme = 'hugo-bearblog'
 author = 'William Ong'
 copyright = 'Copyright © 2026, William Ong.'
@@ -19,7 +19,7 @@ enableRobotsTXT = true
 [params]
   description = "William Ong's personal website."
   title = 'William Ong'
-  favicon = 'images/favicon.png'
+  favicon = 'favicon.svg'
 
 [menu]
   [[menu.main]]
