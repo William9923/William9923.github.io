@@ -14,9 +14,27 @@ Then open http://localhost:1313.
 
 ### New blog post
 
+Create a draft and open it in your editor (defaults to Neovim; set `EDITOR` or `VISUAL` to change it):
+
 ```bash
-hugo new content blog/YYYY-MM-DD-my-post-slug.md
+./scripts/new-post my-post-slug
 ```
+
+Run `mise exec -- hugo server -D` in another terminal to preview drafts. The native Hugo command also works:
+
+```bash
+mise exec -- hugo new content blog/my-post-slug.md
+```
+
+### Browser editor (local only)
+
+Requires Node.js 20+ and Python 3. Start the writing environment with one command:
+
+```bash
+./scripts/write-blog
+```
+
+It starts Hugo preview, Decap's local file proxy, and the admin page, then opens http://localhost:8000/admin/. Press Ctrl+C to stop them. Posts are saved locally, not committed or pushed. The proxy has no authentication and is bound to localhost; don't expose it to your network. The editor files live outside `static/`, so Hugo/Vercel won't publish them.
 
 ### Front matter template
 

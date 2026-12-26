@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+repo_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+slug="writer-test-$$"
+post="$repo_root/content/blog/$slug.md"
+trap 'rm -f "$post"' EXIT
+
+VISUAL= EDITOR=true "$repo_root/scripts/new-post" "$slug"
+test -f "$post"
+grep -q '^draft = true$' "$post"
+grep -q "^title = 'Writer Test " "$post"
+
+if VISUAL= EDITOR=true "$repo_root/scripts/new-post" '../bad-slug' >/dev/null 2>&1; then
+  echo 'invalid slug was accepted' >&2
+  exit 1
+fi
+
+echo 'new-post helper tests passed'
